@@ -61,7 +61,7 @@ mdurl==0.1.2
 mypy==1.19.0
 mypy-extensions==1.1.0
     # via mypy
-openai==2.8.1
+openai==2.9.0
     # via multi-agent-tour-guide
 packaging==25.0
     # via pytest
